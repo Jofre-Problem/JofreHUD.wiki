@@ -4,3 +4,8 @@ MagnumHUD Fonts are broken on Linux, causing the game to crash whenever the pane
 However, thanks to:
 [$WINDOWS] & [$LINUX] tags this can be avoided to not happen.
 However, I am not fully aware of how much this Linux support effort can be.
+
+# Findings
+
+Files that are broken:
+- targetid -> TargetDataLabelUberFullBG: Labeltext brokes the game
