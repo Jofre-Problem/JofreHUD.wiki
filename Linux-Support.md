@@ -5,7 +5,9 @@ However, thanks to:
 [$WINDOWS] & [$LINUX] tags this can be avoided to not happen.
 However, I am not fully aware of how much this Linux support effort can be.
 
-# Findings
+# Edits
 
-Files that are broken:
+Files that have been edited:
 - targetid -> TargetDataLabelUberFullBG: Labeltext brokes the game
+- huddamageaccount -> DamageText font increased size on Linux
+- hudammoweapons -> LowAmmoFont font causes crash
