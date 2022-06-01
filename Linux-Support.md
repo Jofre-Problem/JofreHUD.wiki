@@ -11,3 +11,4 @@ Files that have been edited:
 - targetid -> TargetDataLabelUberFullBG: Labeltext brokes the game
 - huddamageaccount -> DamageText font increased size on Linux
 - hudammoweapons -> LowAmmoFont font causes crash
+- hudplayerhealth -> HighHealt font dead
