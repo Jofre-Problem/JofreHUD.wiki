@@ -2,7 +2,7 @@ JofreHUD Wiki
 * ⭐ Popular topics
 * ⚡ Quick customizations
 
-HUD Information
+# HUD Information
 * [Home](https://github.com/rbjaxter/budhud/wiki/Home)
 * [Installation](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [HUD Troubleshooting](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
