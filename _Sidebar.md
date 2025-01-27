@@ -3,7 +3,7 @@ JofreHUD Wiki
 * ⚡ Quick customizations
 
 ## HUD Information
-* [Home](https://github.com/rbjaxter/budhud/wiki/Home)
+* [Home](https://github.com/Jofre-Problem/JofreHUD/wiki/Home)
 * [Installation](https://github.com/rbjaxter/budhud/wiki/Installation)
 * [HUD Troubleshooting](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
 * [Downloading Older Versions](https://github.com/rbjaxter/budhud/wiki/Downloading-Older-Versions)
