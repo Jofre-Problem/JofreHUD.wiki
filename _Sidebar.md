@@ -15,10 +15,10 @@
 * [**budhud Dev Reference**](budhud-Dev-Reference)
 
 ## HUD Links
-* :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
-* :link: [**Discord**](https://discord.gg/PTWkt3h)
-* :link: [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
-* :link: [**Steam**](http://steamcommunity.com/groups/budhud)
+* :link: [**Screenshots**](https://imgur.com/a/jofrehud-BJQNgBp)
+* :link: [**Discord**](https://discord.gg/EB7HY3SDga)
+* :link: [**Gamebanana**](https://gamebanana.com/mods/437611)
+* :link: [**Steam**](https://steamcommunity.com/id/jofreproblem/)
 
 ## Customizations
 
