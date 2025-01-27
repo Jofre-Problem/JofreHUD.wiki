@@ -3,20 +3,16 @@ JofreHUD Wiki
 * ⚡ Quick customizations
 
 HUD Information
-[Home](https://github.com/rbjaxter/budhud/wiki/Home)
-
-[Installation](https://github.com/rbjaxter/budhud/wiki/Installation)
-
-[HUD Troubleshooting](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
-
-[Downloading Older Versions](https://github.com/rbjaxter/budhud/wiki/Downloading-Older-Versions)
-
-[Translating budhud](https://github.com/rbjaxter/budhud/wiki/Translations)
-[FAQs](https://github.com/rbjaxter/budhud/wiki/FAQs)
-[Credits](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
-[Known Issues](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
-[Lore Zone](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
-[budhud Dev Reference](https://github.com/rbjaxter/budhud/wiki/budhud-Dev-Reference)
+* [Home](https://github.com/rbjaxter/budhud/wiki/Home)
+* [Installation](https://github.com/rbjaxter/budhud/wiki/Installation)
+* [HUD Troubleshooting](https://github.com/rbjaxter/budhud/wiki/HUD-Troubleshooting)
+* [Downloading Older Versions](https://github.com/rbjaxter/budhud/wiki/Downloading-Older-Versions)
+* [Translating budhud](https://github.com/rbjaxter/budhud/wiki/Translations)
+* [FAQs](https://github.com/rbjaxter/budhud/wiki/FAQs)
+* [Credits](https://github.com/rbjaxter/budhud/wiki/HUD-Credits)
+* [Known Issues](https://github.com/rbjaxter/budhud/wiki/Known-Issues)
+* [Lore Zone](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
+* [budhud Dev Reference](https://github.com/rbjaxter/budhud/wiki/budhud-Dev-Reference)
 
 HUD Links
 🔗 [Screenshots](http://imgur.com/a/aJ1K5)
