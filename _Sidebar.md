@@ -14,14 +14,14 @@ JofreHUD Wiki
 * [Lore Zone](https://github.com/rbjaxter/budhud/wiki/Lore-Zone)
 * [budhud Dev Reference](https://github.com/rbjaxter/budhud/wiki/budhud-Dev-Reference)
 
-HUD Links
+## HUD Links
 * 🔗 [Screenshots](http://imgur.com/a/aJ1K5)
 * 🔗 [Discord](https://discord.gg/PTWkt3h)
 * 🔗 [huds.tf](https://huds.tf/forum/showthread.php?tid=207)
 * 🔗 [Steam](http://steamcommunity.com/groups/budhud)
 
-Customizations
-General UI
+## Customizations
+### General UI
 * ⭐⚡ [3D Player Class Model](https://github.com/rbjaxter/budhud/wiki/Player-Class-3D-Model)
 * ⭐⚡ [Closed Captions](https://github.com/rbjaxter/budhud/wiki/Closed-Captions)
 * ⭐⚡ [YouTube/Twitch #User HUDs](https://github.com/rbjaxter/budhud/wiki/YouTube-&-Twitch-User-HUDs)
