@@ -33,16 +33,16 @@ JofreHUD Wiki
 * ⚡ [Transparent Viewmodels](https://github.com/rbjaxter/budhud/wiki/Transparent-Viewmodels)
 * [Damage Numbers](https://github.com/rbjaxter/budhud/wiki/Damage-Numbers)
 
-Health and Ammo
+### Health and Ammo
 * ⚡ [Health & Ammo Animations](https://github.com/rbjaxter/budhud/wiki/Health-&-Ammo-Animations)
 * ⚡ [Larger Health & Ammo](https://github.com/rbjaxter/budhud/wiki/Larger-Health-&-Ammo)
 * ⚡ [Player Health Cross](https://github.com/rbjaxter/budhud/wiki/Player-Health-Cross)
 
-TargetIDs
+### TargetIDs
 * ⚡ [Health Cross](https://github.com/rbjaxter/budhud/wiki/Health-Cross)
 * ⚡ [Health Size](https://github.com/rbjaxter/budhud/wiki/Health-Size)
 
-Main Menu
+### Main Menu
 * ⭐ [Menu Background](https://github.com/rbjaxter/budhud/wiki/Custom-Menu-Background)
 * ⚡ [Hide Friends](https://github.com/rbjaxter/budhud/wiki/Hide-Friends)
 * ⚡ [Get Default Menu Background](https://github.com/rbjaxter/budhud/wiki/Get-Default-Menu-Background)
@@ -51,23 +51,23 @@ Main Menu
 * [Server Favorites](https://github.com/rbjaxter/budhud/wiki/Server-Favorites)
 * [Get Default Main Menu](https://github.com/rbjaxter/budhud/wiki/Get-Default-Main-Menu)
 
-Payload
+### Payload
 * [Get Default Payload Icons](https://github.com/rbjaxter/budhud/wiki/Get-Default-Payload-Icons)
 
-Engineer Customizations
+### Engineer Customizations
 * [Building Display](https://github.com/rbjaxter/budhud/wiki/Building-Display)
 * [Metal Location](https://github.com/rbjaxter/budhud/wiki/Metal-Location)
 
-Medic Customizations
+### Medic Customizations
 * ⚡ [Full Width Charge Meter](https://github.com/rbjaxter/budhud/wiki/Full-Width-Charge-Meter)
 * ⚡ [Rainbow Charge](https://github.com/rbjaxter/budhud/wiki/Rainbow-Ubercharge)
 * ⚡ [Uber % Near Crosshair](https://github.com/rbjaxter/budhud/wiki/Uber-Percentage-Near-Crosshair)
 
-Advanced
+### Advanced
 * [Custom Fonts](https://github.com/rbjaxter/budhud/wiki/Adding-Custom-Fonts)
 * [Item Meters & Item Counters](https://github.com/rbjaxter/budhud/wiki/Item-Meters-&-Item-Counters)
 
-Misc HUD Information
+### Misc HUD Information
 * [Finding Elements](https://github.com/rbjaxter/budhud/wiki/Finding-Elements)
 * [Element Positioning](https://github.com/rbjaxter/budhud/wiki/Element-Positioning)
 * [Adding / Replacing Custom Fonts](https://github.com/rbjaxter/budhud/wiki/Adding---Replacing-Custom-Fonts)
