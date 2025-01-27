@@ -15,10 +15,10 @@ JofreHUD Wiki
 * [budhud Dev Reference](https://github.com/rbjaxter/budhud/wiki/budhud-Dev-Reference)
 
 ## HUD Links
-* 🔗 [Screenshots](http://imgur.com/a/aJ1K5)
-* 🔗 [Discord](https://discord.gg/PTWkt3h)
-* 🔗 [huds.tf](https://huds.tf/forum/showthread.php?tid=207)
-* 🔗 [Steam](http://steamcommunity.com/groups/budhud)
+* 🔗 [Screenshots](https://imgur.com/a/BJQNgBp)
+* 🔗 [Discord](https://discord.gg/EB7HY3SDga)
+* 🔗 [Gamebanana](https://gamebanana.com/mods/437611)
+* 🔗 [Steam](https://steamcommunity.com/id/jofreproblem)
 
 ## Customizations
 ### General UI
