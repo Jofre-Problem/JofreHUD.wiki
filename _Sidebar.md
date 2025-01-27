@@ -1,73 +1,74 @@
-JofreHUD Wiki
-* ⭐ Popular topics
-* ⚡ Quick customizations
+# budhud wiki
+* :star: _Popular topics_
+* :zap: _Quick customizations_
 
 ## HUD Information
-* [Home](https://github.com/Jofre-Problem/JofreHUD/wiki/Home)
-* [Installation](https://github.com/Jofre-Problem/JofreHUD/wiki/Installation)
-* [HUD Troubleshooting](https://github.com/Jofre-Problem/JofreHUD/wiki/HUD-Troubleshooting)
-* [Downloading Older Versions](https://github.com/Jofre-Problem/JofreHUD/wiki/Downloading-Older-Versions)
-* [Translating budhud](https://github.com/Jofre-Problem/JofreHUD/wiki/Translations)
-* [FAQs](https://github.com/Jofre-Problem/JofreHUD/wiki/FAQs)
-* [Credits](https://github.com/Jofre-Problem/JofreHUD/wiki/HUD-Credits)
-* [Known Issues](https://github.com/Jofre-Problem/JofreHUD/wiki/Known-Issues)
-* [Lore Zone](https://github.com/Jofre-Problem/JofreHUD/wiki/Lore-Zone)
-* [budhud Dev Reference](https://github.com/Jofre-Problem/JofreHUD/wiki/budhud-Dev-Reference)
+* [**Home**](Home)
+* [**Installation**](Installation)
+* [**HUD Troubleshooting**](HUD-Troubleshooting)
+* [**Downloading Older Versions**](Downloading-Older-Versions)
+* [**Translating budhud**](Translations)
+* [**FAQs**](FAQs)
+* [**Credits**](HUD-Credits)
+* [**Known Issues**](Known-Issues)
+* [**Lore Zone**](Lore-Zone)
+* [**budhud Dev Reference**](budhud-Dev-Reference)
 
 ## HUD Links
-* 🔗 [Screenshots](https://imgur.com/a/BJQNgBp)
-* 🔗 [Discord](https://discord.gg/EB7HY3SDga)
-* 🔗 [Gamebanana](https://gamebanana.com/mods/437611)
-* 🔗 [Steam](https://steamcommunity.com/id/jofreproblem)
+* :link: [**Screenshots**](http://imgur.com/a/aJ1K5)
+* :link: [**Discord**](https://discord.gg/PTWkt3h)
+* :link: [**huds.tf**](https://huds.tf/forum/showthread.php?tid=207)
+* :link: [**Steam**](http://steamcommunity.com/groups/budhud)
 
 ## Customizations
+
 ### General UI
-* ⭐⚡ [3D Player Class Model](https://github.com/Jofre-Problem/JofreHUD/wiki/Player-Class-3D-Model)
-* ⭐⚡ [Closed Captions](https://github.com/Jofre-Problem/JofreHUD/wiki/Closed-Captions)
-* ⭐⚡ [YouTube/Twitch #User HUDs](https://github.com/Jofre-Problem/JofreHUD/wiki/YouTube-&-Twitch-User-HUDs)
-* ⭐ [Crosshairs](https://github.com/Jofre-Problem/JofreHUD/wiki/Crosshairs)
-* ⭐ [Modifying Colors](https://github.com/Jofre-Problem/JofreHUD/wiki/Modifying-Colors)
-* ⚡ [Speedometer](https://github.com/Jofre-Problem/JofreHUD/wiki/Speedometer)
-* ⚡ [Chat Location](https://github.com/Jofre-Problem/JofreHUD/wiki/Chat-Location)
-* ⚡ [Streamer HUD](https://github.com/Jofre-Problem/JofreHUD/wiki/Streamer-HUD)
-* ⚡ [Transparent Viewmodels](https://github.com/Jofre-Problem/JofreHUD/wiki/Transparent-Viewmodels)
-* [Damage Numbers](https://github.com/Jofre-Problem/JofreHUD/wiki/Damage-Numbers)
+* :star::zap: [**3D Player Class Model**](Player-Class-3D-Model)
+* :star::zap: [**Closed Captions**](Closed-Captions)
+* :star::zap: [**YouTube/Twitch #User HUDs**](YouTube-&-Twitch-User-HUDs)
+* :star: [**Crosshairs**](Crosshairs)
+* :star: [**Modifying Colors**](Modifying-Colors)
+* :zap: [**Speedometer**](Speedometer)
+* :zap: [**Chat Location**](Chat-Location)
+* :zap: [**Streamer HUD**](Streamer-HUD)
+* :zap: [**Transparent Viewmodels**](Transparent-Viewmodels)
+* [**Damage Numbers**](Damage-Numbers)
 
 ### Health and Ammo
-* ⚡ [Health & Ammo Animations](https://github.com/Jofre-Problem/JofreHUD/wiki/Health-&-Ammo-Animations)
-* ⚡ [Larger Health & Ammo](https://github.com/Jofre-Problem/JofreHUD/wiki/Larger-Health-&-Ammo)
-* ⚡ [Player Health Cross](https://github.com/Jofre-Problem/JofreHUD/wiki/Player-Health-Cross)
+* :zap: [**Health & Ammo Animations**](Health-&-Ammo-Animations)
+* :zap: [**Larger Health & Ammo**](Larger-Health-&-Ammo)
+* :zap: [**Player Health Cross**](Player-Health-Cross)
 
 ### TargetIDs
-* ⚡ [Health Cross](https://github.com/Jofre-Problem/JofreHUD/wiki/Health-Cross)
-* ⚡ [Health Size](https://github.com/Jofre-Problem/JofreHUD/wiki/Health-Size)
+* :zap: [**Health Cross**](Health-Cross)
+* :zap: [**Health Size**](Health-Size)
 
 ### Main Menu
-* ⭐ [Menu Background](https://github.com/Jofre-Problem/JofreHUD/wiki/Custom-Menu-Background)
-* ⚡ [Hide Friends](https://github.com/Jofre-Problem/JofreHUD/wiki/Hide-Friends)
-* ⚡ [Get Default Menu Background](https://github.com/Jofre-Problem/JofreHUD/wiki/Get-Default-Menu-Background)
-* ⚡ [Hide MOTD](https://github.com/Jofre-Problem/JofreHUD/wiki/Hide-MOTD)
-* ⚡ [Hide Menu Stats](https://github.com/Jofre-Problem/JofreHUD/wiki/Hide-Menu-Stats)
-* [Server Favorites](https://github.com/Jofre-Problem/JofreHUD/wiki/Server-Favorites)
-* [Get Default Main Menu](https://github.com/Jofre-Problem/JofreHUD/wiki/Get-Default-Main-Menu)
+* :star: [**Menu Background**](Custom-Menu-Background)
+* :zap: [**Hide Friends**](Hide-Friends)
+* :zap: [**Get Default Menu Background**](Get-Default-Menu-Background)
+* :zap: [**Hide MOTD**](Hide-MOTD)
+* :zap: [**Hide Menu Stats**](Hide-Menu-Stats)
+* [**Server Favorites**](Server-Favorites)
+* [**Get Default Main Menu**](Get-Default-Main-Menu)
 
 ### Payload
-* [Get Default Payload Icons](https://github.com/Jofre-Problem/JofreHUD/wiki/Get-Default-Payload-Icons)
+* [**Get Default Payload Icons**](Get-Default-Payload-Icons)
 
 ### Engineer Customizations
-* [Building Display](https://github.com/Jofre-Problem/JofreHUD/wiki/Building-Display)
-* [Metal Location](https://github.com/Jofre-Problem/JofreHUD/wiki/Metal-Location)
+* [**Building Display**](Building-Display)
+* [**Metal Location**](Metal-Location)
 
 ### Medic Customizations
-* ⚡ [Full Width Charge Meter](https://github.com/Jofre-Problem/JofreHUD/wiki/Full-Width-Charge-Meter)
-* ⚡ [Rainbow Charge](https://github.com/Jofre-Problem/JofreHUD/wiki/Rainbow-Ubercharge)
-* ⚡ [Uber % Near Crosshair](https://github.com/Jofre-Problem/JofreHUD/wiki/Uber-Percentage-Near-Crosshair)
+* :zap: [**Full Width Charge Meter**](Full-Width-Charge-Meter)
+* :zap: [**Rainbow Charge**](Rainbow-Ubercharge)
+* :zap: [**Uber % Near Crosshair**](Uber-Percentage-Near-Crosshair)
 
 ### Advanced
-* [Custom Fonts](https://github.com/Jofre-Problem/JofreHUD/wiki/Adding-Custom-Fonts)
-* [Item Meters & Item Counters](https://github.com/Jofre-Problem/JofreHUD/wiki/Item-Meters-&-Item-Counters)
+* [**Custom Fonts**](Adding-Custom-Fonts)
+* [**Item Meters & Item Counters**](Item-Meters-&-Item-Counters)
 
-### Misc HUD Information
-* [Finding Elements](https://github.com/Jofre-Problem/JofreHUD/wiki/Finding-Elements)
-* [Element Positioning](https://github.com/Jofre-Problem/JofreHUD/wiki/Element-Positioning)
-* [Adding / Replacing Custom Fonts](https://github.com/Jofre-Problem/JofreHUD/wiki/Adding---Replacing-Custom-Fonts)
+## Misc HUD Information
+* [**Finding Elements**](Finding-Elements)
+* [**Element Positioning**](Element-Positioning)
+* [**Adding / Replacing Custom Fonts**](Adding---Replacing-Custom-Fonts)
