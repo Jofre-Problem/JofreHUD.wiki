@@ -1,4 +1,4 @@
-# budhud wiki
+# JofreHUD Wiki
 * :star: _Popular topics_
 * :zap: _Quick customizations_
 
