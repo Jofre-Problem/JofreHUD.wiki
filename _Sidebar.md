@@ -1,4 +1,3 @@
-
-## JofreHUD Wiki
+### JofreHUD Wiki
 * ⭐ Popular topics
 * ⚡ Quick customizations
