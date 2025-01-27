@@ -1,3 +1,3 @@
-budhud wiki
-⭐ Popular topics
-⚡ Quick customizations
+# jofrehud wiki
+* ⭐ Popular topics
+* ⚡ Quick customizations
