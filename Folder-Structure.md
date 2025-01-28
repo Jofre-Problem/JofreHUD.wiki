@@ -11,11 +11,20 @@
 │   ├── ...
 │   ├── jofrehud-main/
 │   │   ├── #customization/
-│   │   ├── base/
-│   │   ├── extd/
-│   │   ├── frag/
-│   │   ├── info.vdf
-│   │   └── ...
+│   │   ├── #users/
+│   │   ├── ^docs/
+│   │   ├── ^root/
+│   │   ├── _4plug/
+│   │   ├── _fixes/
+│   │   ├── _mainstream/
+│   │   ├── _stream/
+│   │   ├── _jofrenew/
+│   │   ├── _jofrehud/
+│   │   ├── z_tf2
+│   │   ├── z_hl2
+│   │   ├── z_platform
+│   │   ├── ...
+│   │   └── info.vdf
 │   ├── ...
 │   └── ...
 ├── maps/
@@ -31,10 +40,10 @@ Folder | Description
 #customization | Drag & Drop folder for very unique niche customizations that dont deserver special treatment
 #users | Users unique edits, same system as BudHUD
 ^docs | JarateKing & VGP Documentation for reference, also with some stuff from me, such as templates
-^root | Side map vote / voice menu open
-MenuClose | Side map vote / voice menu close
-MenuPulse | 
-TimerIncrement | 
+^root | All .res file without any changes, comes from .bat
+_4plug | 
+_stream | Stream Mode
+_mainstream | Fixes and QoL
 
 
 # Supported Gamemodes
