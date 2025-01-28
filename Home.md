@@ -2,7 +2,7 @@ Welcome to the JofreHUD-Dev wiki!
 
 This will be mainly a "blog" for other HUD developers and myself to use.
 # Notice
-When downloading the HUD's zip file, the extracted folder **MUST** be named `fragmenthud`.
+When downloading the HUD's zip file, the extracted folder **MUST** be named `jofrehud-main`.
 
 If it is not, then it will NOT work!
 
@@ -16,11 +16,11 @@ Your `<TF2 ROOT>/tf/` folder should look something similar to this:
 ├── custom/
 │   ├── ...
 │   ├── ...
-│   ├── fragmenthud/
+│   ├── jofrehud-main/
 │   │   ├── ...
-│   │   ├── base/
-│   │   ├── extd/
-│   │   ├── frag/
+│   │   ├── dev/
+│   │   ├── cfg/
+│   │   ├── _jofrenew/
 │   │   ├── info.vdf
 │   │   └── ...
 │   ├── ...
